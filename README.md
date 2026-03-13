@@ -65,4 +65,4 @@ docker compose -f docker/compose.yaml up
 
 ### Dataset
 
-Our dataset is available upon request, please contact the author to get access
+Our dataset is available upon request, please contact the authors to get access
